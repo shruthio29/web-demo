@@ -1,4 +1,4 @@
-steps to work on git
+git workflow
 git init: for inilizing local repo -------> it creates logical separation within folder
 git add <file_name>/ git add .( add all file)  ........>add from workspace to staging area
 git commit -m "message" ..........>saves the current changes in local repository
